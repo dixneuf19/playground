@@ -1,6 +1,6 @@
 // Run by deno (make check-format): npm: imports, so no package.json or node_modules.
 import js from "npm:@eslint/js@10.0.1";
-import globals from "npm:globals@17.14.0";
+import globals from "npm:globals@17.15.0";
 
 export default [
   js.configs.recommended,
